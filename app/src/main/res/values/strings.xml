@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">S²</string>
+    <string name="accessibility_service_label">S² Cipher Service</string>
+    <string name="accessibility_service_description">Allows S² to read text fields so you can encrypt/decrypt in place by dragging the floating bubble.</string>
+</resources>
