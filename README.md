@@ -47,5 +47,4 @@ Enco-Deco processes all encoding and decoding entirely **locally on your device*
 ## 🤝 Contributing
 Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/shaikhsarfarazss/Enco-Deco/issues).
 
-## 📝 License
-This project is licensed under the MIT License.
+
